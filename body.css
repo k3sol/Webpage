@@ -1,0 +1,498 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main content */
+
+.main{
+    max-width: 100%;
+}
+
+.banner {
+    background-color: black;
+    width: 100%;
+    height: 600px;
+    margin: 0;
+    overflow: hidden;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.main_text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 85px 20px 85px;
+    background-color: rgb(209, 116, 183);
+    font-size: 20px;
+}
+
+.main_text2{
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+}
+
+
+.sliding-text {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.sliding-text details {
+    width: 100%;
+}
+
+.sliding-text summary {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    background-color: rgb(209, 116, 183);
+    border-radius: 10px;
+
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+}
+
+.sliding-text summary::-webkit-details-marker {
+    display: none;
+}
+
+.sliding-text summary::marker {
+    content: "";
+}
+
+.sliding-text summary h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 28px;
+}
+
+.arrow {
+    position: absolute;
+    right: 25px;
+
+    width: 12px;
+    height: 12px;
+
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+
+    transform: rotate(45deg);
+    transition: transform 0.3s ease;
+}
+
+details[open] .arrow {
+    transform: rotate(225deg);
+}
+
+.sliding-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+
+    margin-top: 15px;
+    padding: 20px;
+
+    background-color: #000000;
+    color: white;
+    border-radius: 10px;
+}
+
+.sliding-sub {
+    flex: 1;
+    min-width: 0;
+    padding: 20px;
+}
+
+.sliding-sub > h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.sliding-subcontent {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #c5c5c5;
+}
+
+.sliding-subcontent h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.sliding-subcontent p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.sliding-text summary:hover {
+    background-color: rgb(204, 0, 204);
+}
+
+
+.carousel-section {
+    padding: 15px 40px;
+    background-color: #111;
+    color: white;
+}
+
+.carousel-section > h2 {
+    font-family: Arial, sans-serif;
+    margin-bottom: 25px;
+}
+
+.carousel {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+
+
+.carousel-track {
+    display: flex;
+    width: 100%;
+    transition: transform 0.5s ease-in-out;
+
+}
+
+.carousel-slide {
+    flex: 0 0 100%;
+    min-width: 0;
+}
+
+.carousel-slide img {
+    display: block;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+
+/* Content carousel */
+
+.content-carousel .carousel-slide {
+    display: flex;
+    align-items: center;
+
+    background-color: #222;
+}
+
+.content-carousel .carousel-slide img {
+    width: 60%;
+    height: 450px;
+}
+
+.slide-text {
+    flex: 1;
+    padding: 30px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.slide-text h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.slide-text p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+
+    font-size: 25px;
+    cursor: pointer;
+
+    z-index: 10;
+    transition: background-color 0.2s;
+}
+
+.carousel-btn:hover {
+    background-color: rgb(204, 0, 204);
+}
+
+.carousel-btn.prev {
+    left: 20px;
+}
+
+.carousel-btn.next {
+    right: 20px;
+}
+
+
+.bt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.bt button{
+    padding: 20px 30px;
+    border-radius: 50px;
+    border: none;
+    font-size: 18px;
+    font-weight:bolder;
+    background-color: rgb(209, 116, 183);
+    cursor: pointer;
+    color: rgb(242, 242, 242);
+}
+
+.bt button:hover{
+    background-color: rgba(209, 116, 183, 0.769);
+}
+
+@media (max-width: 1000px) {
+
+    .banner {
+       height: 400px;
+    }
+
+    .banner img {
+        object-position: center;
+    }
+
+    .main_text {
+        font-size: 18px;
+    }
+
+    .main_text2 {
+        font-size: 15px;
+    }
+
+    /* Sliding */
+
+    .sliding-text {
+        width: 94%;
+    }
+
+    .sliding-content {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .sliding-sub {
+        padding: 10px;
+    }
+
+    .sliding-subcontent h3 {
+        font-size: 16px;
+    }
+
+    /* Carousel */
+
+    .carousel-section {
+        padding: 20px 25px;
+    }
+
+    .carousel-slide img {
+        height: 350px;
+    }
+
+    .content-carousel .carousel-slide img {
+        width: 50%;
+        height: 350px;
+    }
+
+    .slide-text {
+        padding: 20px;
+    }
+
+    .slide-text h2 {
+        font-size: 1.6rem;
+    }
+
+    .slide-text p {
+        font-size: 1rem;
+    }
+
+    .carousel-btn {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+
+}
+
+
+/* mobile */
+
+@media (max-width: 650px) {
+
+    .banner {
+       height: 280px;
+    }
+
+    .main_text {
+        padding: 15px 20px;
+        font-size: 15px;
+    }
+
+    .main_text2 {
+        font-size: 13px;
+    }
+
+    /* Sliding text */
+
+    .sliding-text {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .sliding-text summary {
+        padding: 18px 35px 18px 15px;
+    }
+
+    .sliding-text summary h1 {
+        font-size: 21px;
+    }
+
+    .arrow {
+        right: 15px;
+        width: 10px;
+        height: 10px;
+    }
+
+    .sliding-content {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .sliding-sub {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .sliding-sub > h2 {
+        font-size: 20px;
+    }
+
+    .sliding-subcontent h3 {
+        font-size: 16px;
+    }
+
+    .sliding-subcontent p {
+        font-size: 14px;
+    }
+
+    /* Carousel */
+
+    .carousel-section {
+        padding: 20px 15px;
+    }
+
+    .carousel-section > h2 {
+        font-size: 1.3rem;
+    }
+
+    .content-carousel .carousel-slide {
+        flex-direction: column;
+    }
+
+    .content-carousel .carousel-slide img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .carousel-slide img {
+        height: 250px;
+    }
+
+    .slide-text {
+        width: 100%;
+        padding: 20px 35px;
+    }
+
+    .slide-text h2 {
+        font-size: 1.4rem;
+    }
+
+    .slide-text p {
+        font-size: 1rem;
+    }
+
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .carousel-btn.prev {
+        left: 10px;
+    }
+
+    .carousel-btn.next {
+        right: 10px;
+    }
+
+    /* Button */
+
+    .bt {
+        padding: 25px 15px;
+    }
+
+    .bt button {
+        padding: 15px 25px;
+        font-size: 16px;
+        max-width: 100%;
+    }
+
+}
+
+
+
+
+
+/* Colors used in the project:
+Light purple/pink: rgb(209, 116, 183)
+Purple: rgb(204, 0, 204)
+Dark-blue: rgb(28, 44, 84)
+Acquamarine: rgb(75, 195, 181)
+Black: rgb(0, 0, 0)
+
+Fonts: Ode to idle gaming
+Arial black
+Arial regular
+*/

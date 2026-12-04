@@ -1,0 +1,190 @@
+/* Cosplay */
+
+.cosplay {
+    background-color: rgb(209, 116, 183);
+    color: black;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.cosplay h1 {
+    margin: 0;
+    padding: 30px 40px;
+
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.cosplay_img {
+    display: block;
+
+    width: 100%;
+    height: 600px;
+
+    object-fit: cover;
+    object-position: center;
+
+    margin: 0;
+    padding: 0;
+}
+
+.cosplay_content {
+    padding: 30px 80px;
+}
+
+.cosplay_content p {
+    font-size: 1.1rem;
+    line-height: 1.4;
+
+    margin: 0 0 20px;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+.cosplay_content h2 {
+    font-size: 1.6rem;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.cosplay_content ul {
+    padding-left: 25px;
+    margin-bottom: 30px;
+}
+
+.cosplay_content li {
+    font-size: 1.1rem;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.cosplay_info {
+    background-color:rgb(175, 96, 153);
+    padding: 20px 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.cosplay_info p {
+    margin-bottom: 10px;
+}
+
+.cosplay_info p:last-child {
+    margin-bottom: 0;
+}
+
+
+.sponsors {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: white;
+}
+
+.sponsors img {
+    max-width: 100%;
+    height: 300px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+
+    .cosplay h1 {
+        font-size: 2rem;
+        padding: 25px 30px;
+    }
+
+    .cosplay_img {
+        height: 450px;
+    }
+
+    .cosplay_content {
+        padding: 30px 40px;
+    }
+
+    .cosplay_content p {
+        font-size: 18px;
+    }
+
+    .cosplay_content h2 {
+        font-size: 1.4rem;
+    }
+
+    .cosplay_content li {
+        font-size: 1rem;
+    }
+
+    .sponsors {
+        padding: 20px;
+        font-size: 15px;
+    }
+
+    .sponsors img {
+        height: 220px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+
+    .cosplay {
+        margin: 0;
+    }
+
+    .cosplay h1 {
+        font-size: 1.6rem;
+        padding: 25px 15px;
+    }
+
+    .cosplay_img {
+        height: 300px;
+    }
+
+    .cosplay_content {
+        padding: 25px 20px;
+    }
+
+    .cosplay_content p {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .cosplay_content h2 {
+        font-size: 1.3rem;
+        margin-top: 25px;
+    }
+
+    .cosplay_content ul {
+        padding-left: 20px;
+    }
+
+    .cosplay_content li {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .cosplay_info {
+        padding: 15px;
+    }
+
+    .sponsors {
+        padding: 20px 15px;
+        font-size: 15px;
+    }
+
+    .sponsors img {
+        height: auto;
+        max-height: 180px;
+        max-width: 100%;
+        width: auto;
+    }
+
+}
